@@ -1,0 +1,11 @@
+{
+  "version": "1.0.1",
+  "releasedAt": "2026-12-01",
+  "notes": "將園區名稱與木牌文字更新為「狗貓躍動園區」",
+  "files": [
+    "index.html"
+  ],
+  "hashes": {
+    "index.html": "635d38c54ef005e9378a243cc5d49db3a8abf6e4853923fb95a78466efec8ccc"
+  }
+}
